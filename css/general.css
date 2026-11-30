@@ -1,0 +1,142 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Fondo azul por defecto para todas las páginas internas */
+body {
+    background-color: rgb(77, 77, 212);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 300;
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Fondo con la foto del salón SOLO para las páginas que tengan esta clase */
+body.fondo-salon {
+    background-image: url("../IMG/salon.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* Encabezado y navegación con Flexbox */
+header {
+    padding: 1.5rem 1rem;
+    background-color: rgba(17, 38, 71, 0.8);
+}
+
+.logo-principal {
+    max-width: 280px;
+    width: 75%;
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.logo-principal:hover {
+    transform: scale(1.05);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: #ffd7d7;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #ffd90f;
+    color: #112647;
+}
+
+/* Contenedor principal compartido */
+main {
+    flex: 1;
+    padding: 1rem;
+}
+
+.contenido {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: rgba(17, 38, 71, 0.85);
+    color: white;
+    border-radius: 10px;
+    line-height: 1.6;
+}
+
+.contenido h1 {
+    font-family: "Candal", sans-serif;
+    color: #ffd90f;
+    margin-bottom: 1.5rem;
+}
+
+.contenido h2 {
+    color: #ffd90f;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.contenido p {
+    margin-bottom: 1rem;
+}
+
+/* Estilos para 404.html y confirmacion.html */
+.contenedor-centrado {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tarjeta-mensaje {
+    max-width: 600px;
+    padding: 2rem;
+    background-color: rgba(17, 38, 71, 0.85);
+    border-radius: 12px;
+}
+
+.tarjeta-mensaje img {
+    max-width: 250px;
+    border-radius: 8px;
+    margin: 1.5rem 0;
+}
+
+.boton-volver {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.8rem 1.5rem;
+    background-color: #ffd90f;
+    color: #112647;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.boton-volver:hover {
+    transform: scale(1.05);
+    background-color: #f1c40f;
+}
+
+/* Pie de página */
+footer {
+    padding: 1rem;
+    background-color: rgba(17, 38, 71, 0.9);
+    color: #ffd7d7;
+    font-size: 0.9rem;
+}
